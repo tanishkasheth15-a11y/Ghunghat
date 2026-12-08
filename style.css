@@ -1,0 +1,656 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f0e8;
+    color: #282b38;
+    line-height: 1.7;
+}
+
+h1, h2, h3, .logo {
+    font-family: Georgia, serif;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #f4f0e8;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #28344c;
+    text-decoration: none;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #a45135;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(
+            rgba(20, 27, 43, 0.35),
+            rgba(20, 27, 43, 0.45)
+        ),
+        url("Embroidered%20Butta%20Textile%20Close-Up.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 600px;
+    padding: 45px;
+    background: rgba(244, 240, 232, 0.88);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    color: #28344c;
+    margin: 15px 0;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+.section-divider {
+    height: 60px;
+    background: #e7dfd0;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 38px;
+    color: #28344c;
+    margin-bottom: 20px;
+}
+
+.eyebrow {
+    color: #a45135;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-intro {
+    max-width: 750px;
+    margin: 15px auto 30px;
+    color: #666;
+}
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    padding: 12px 28px;
+    margin-top: 15px;
+    background: #28344c;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #a45135;
+}
+
+/* PROCESS TIMELINE */
+
+.process-section {
+    background:
+        linear-gradient(rgba(38, 34, 29, 0.18), rgba(38, 34, 29, 0.18)),
+        url("Artisanal%20Floral%20Block-Print%20Workshop.png") center / cover no-repeat;
+}
+
+.process-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 42px 5%;
+    background: rgba(244, 240, 232, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+}
+
+.timeline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 45px 0 25px;
+}
+
+.timeline-step {
+    padding: 20px 12px;
+    min-width: 130px;
+}
+
+.timeline-step span {
+    color: #a45135;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.timeline-step h3 {
+    color: #28344c;
+    margin: 8px 0;
+}
+
+.timeline-step p {
+    font-size: 13px;
+}
+
+.arrow {
+    color: #a45135;
+    font-size: 25px;
+}
+
+/* STORY SECTION */
+
+.story-section {
+    background:
+        linear-gradient(rgba(38, 34, 29, 0.18), rgba(38, 34, 29, 0.18)),
+        url("old-hand-weaving-vintage-wooden-loom-being-used-to-make-fabric-old-hand-weaving-vintage-wooden-loom-being-used-to-make-fabric-246011960.webp") center / cover no-repeat;
+}
+
+.story-section-panel {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 42px 5%;
+    background: rgba(244, 240, 232, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(4px);
+}
+
+/* PAGE HEADINGS */
+
+.page-heading {
+    text-align: center;
+    padding: 100px 8%;
+    background: #e7dfd0;
+}
+
+.page-heading h1 {
+    font-size: 48px;
+    color: #28344c;
+    margin: 15px 0;
+}
+
+.page-heading p {
+    max-width: 700px;
+    margin: auto;
+}
+
+.catalog-page-heading {
+    background:
+        linear-gradient(rgba(40, 43, 56, 0.16), rgba(40, 43, 56, 0.16)),
+        url("Elegant%20Floral%20Textile%20Collection.png") center / cover no-repeat;
+}
+
+.process-page-heading {
+    background:
+        linear-gradient(rgba(40, 43, 56, 0.16), rgba(40, 43, 56, 0.16)),
+        url("process-heading-dyed-fabrics.png") center / cover no-repeat;
+}
+
+.story-page-heading {
+    background:
+        linear-gradient(rgba(40, 43, 56, 0.16), rgba(40, 43, 56, 0.16)),
+        url("story1.png") center / cover no-repeat;
+}
+
+.page-heading-panel {
+    max-width: 860px;
+    margin: auto;
+    padding: 32px 48px;
+    background: rgba(244, 240, 232, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(4px);
+}
+
+/* COLLECTION GRID */
+
+.catalog-category {
+    position: relative;
+    --side-border-color: #a45135;
+    --side-border-width: 30px;
+    --side-border-repeat: 124px;
+    padding: 45px 0 10px;
+}
+
+.catalog-category::before,
+.catalog-category::after {
+    position: absolute;
+    top: 20px;
+    bottom: 20px;
+    width: var(--side-border-width);
+    content: "";
+    pointer-events: none;
+    background-color: var(--side-border-color);
+    -webkit-mask-image: url("catalog-side-border.svg");
+    mask-image: url("catalog-side-border.svg");
+    -webkit-mask-repeat: repeat-y;
+    mask-repeat: repeat-y;
+    -webkit-mask-size: 100% var(--side-border-repeat);
+    mask-size: 100% var(--side-border-repeat);
+}
+
+.catalog-category::before {
+    left: 3%;
+}
+
+.catalog-category::after {
+    right: 3%;
+    transform: scaleX(-1);
+}
+
+.three-piece-category {
+    --side-border-color: #a45135;
+    --side-border-width: 32px;
+    --side-border-repeat: 128px;
+}
+
+.block-print-category {
+    --side-border-color: #28344c;
+    --side-border-width: 26px;
+    --side-border-repeat: 104px;
+}
+
+.bandhani-category {
+    --side-border-color: #8d5b48;
+    --side-border-width: 30px;
+    --side-border-repeat: 144px;
+}
+
+.geometric-category {
+    --side-border-color: #68764d;
+    --side-border-width: 24px;
+    --side-border-repeat: 96px;
+}
+
+.catalog-category:nth-of-type(even) {
+    background: #e7dfd0;
+}
+
+.category-heading {
+    text-align: center;
+    padding: 25px 8% 35px;
+}
+
+.category-heading h2 {
+    font-size: 34px;
+    color: #28344c;
+    margin-top: 10px;
+}
+
+.collection-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    gap: 10px;
+    padding: 0 8% 55px;
+}
+
+.bandhani-category .collection-grid,
+.geometric-category .collection-grid {
+    justify-content: center;
+}
+
+.collection-card {
+    flex: 1 1 220px;
+    max-width: 32%;
+    padding: 4px;
+    background: #fff;
+    border-radius: 2px;
+    box-shadow: 0 3px 12px rgba(40, 43, 56, 0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.collection-card.is-landscape {
+    flex-basis: calc(33.333% - 7px);
+    max-width: calc(33.333% - 7px);
+}
+
+.collection-card:hover {
+    transform: translateY(-5px) rotate(0.35deg);
+    box-shadow: 0 12px 24px rgba(40, 43, 56, 0.18);
+}
+
+.image-only-category .collection-card {
+    box-shadow: none;
+    transition: transform 0.35s ease;
+}
+
+.image-only-category .collection-card:hover {
+    box-shadow: none;
+}
+
+.collection-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.three-piece-grid {
+    display: flex;
+    justify-content: center;
+}
+
+.three-piece-grid .collection-card {
+    max-width: none;
+    flex: none;
+    width: fit-content;
+}
+
+.three-piece-grid img {
+    width: auto;
+    max-width: 100%;
+    height: 410px;
+}
+
+.collection-card h3 {
+    color: #28344c;
+    margin: 12px 10px 10px;
+    font-size: 15px;
+}
+
+@media (min-width: 1200px) {
+    .block-print-category .collection-card:nth-child(8) {
+        margin-top: calc(-23.8vw);
+    }
+
+    .block-print-category .collection-card:nth-child(9) {
+        margin-top: calc(-24.8vw);
+    }
+}
+
+@media (max-width: 1000px) {
+    .collection-card {
+        max-width: 48%;
+    }
+}
+
+/* PROCESS DETAIL PAGE */
+
+.process-detail {
+    padding: 60px 8%;
+}
+
+.process-row {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-bottom: 70px;
+}
+
+.process-row:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.process-row img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.process-row span {
+    color: #a45135;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.process-row h2 {
+    color: #28344c;
+    margin: 12px 0;
+}
+
+/* STORY PAGE */
+
+.story-content {
+    position: relative;
+    padding: 0;
+}
+
+.story-content::before,
+.story-content::after {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 64px;
+    content: "";
+    pointer-events: none;
+    background-image: url("story-bottom-rhombus.svg");
+    background-repeat: repeat-y;
+    background-position: center top;
+    background-size: 64px 64px;
+}
+
+.story-content::before {
+    left: 3%;
+}
+
+.story-content::after {
+    right: 3%;
+}
+
+.story-content-copy {
+    max-width: 850px;
+    margin: auto;
+    padding: 70px 80px;
+}
+
+.story-content h2 {
+    color: #28344c;
+    margin: 35px 0 12px;
+    font-size: 30px;
+}
+
+.story-content h3 {
+    color: #a45135;
+    margin-top: 45px;
+    font-size: 23px;
+}
+
+/* FOOTER */
+
+footer {
+    position: relative;
+    isolation: isolate;
+    background: #28344c;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer::before {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    content: "";
+    pointer-events: none;
+    background-color: #a45135;
+    opacity: 0.45;
+    -webkit-mask-image: url("catalog-side-border.svg");
+    mask-image: url("catalog-side-border.svg");
+    -webkit-mask-repeat: repeat;
+    mask-repeat: repeat;
+    -webkit-mask-size: 64px 180px;
+    mask-size: 64px 180px;
+}
+
+footer > * {
+    position: relative;
+    z-index: 1;
+}
+
+footer a {
+    color: #e5b18b;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #ccc;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 30px 5%;
+    }
+
+    .hero-content {
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .section h2 {
+        font-size: 30px;
+    }
+
+    .timeline {
+        flex-direction: column;
+    }
+
+    .arrow {
+        transform: rotate(90deg);
+    }
+
+    .collection-grid {
+        gap: 10px;
+        padding: 0 5% 40px;
+    }
+
+    .catalog-category::before,
+    .catalog-category::after {
+        top: 16px;
+        bottom: 16px;
+        left: 1%;
+        right: 1%;
+        width: 10px;
+        -webkit-mask-size: 100% 72px;
+        mask-size: 100% 72px;
+    }
+
+    .three-piece-grid img {
+        height: 320px;
+    }
+
+    .collection-card {
+        flex-basis: 180px;
+        max-width: calc(50% - 7px);
+    }
+
+    .collection-card.is-landscape {
+        flex-basis: calc(50% - 7px);
+        max-width: calc(50% - 7px);
+    }
+
+    .process-row,
+    .process-row:nth-child(even) {
+        flex-direction: column;
+    }
+
+    .process-row img {
+        width: 100%;
+        height: 260px;
+    }
+
+    .page-heading h1 {
+        font-size: 36px;
+    }
+
+    .catalog-page-heading {
+        padding: 60px 5%;
+    }
+
+    .page-heading-panel {
+        padding: 24px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .three-piece-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .three-piece-grid img {
+        height: 360px;
+    }
+
+    .collection-card,
+    .collection-card.is-landscape {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .collection-card {
+        transition: none;
+    }
+}
